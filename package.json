@@ -57,7 +57,7 @@
         "commander": "^15.0.0",
         "ink": "^8.0.0",
         "react": "^19.2.0",
-        "string-width": "^8.2.2",
+        "string-width": "^9.0.0",
         "wrap-ansi": "^10.0.0"
     },
     "devDependencies": {

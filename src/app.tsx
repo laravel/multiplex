@@ -61,7 +61,8 @@ export function App({
     outputRef,
     supervisorRef: externalSupervisorRef,
 }: AppProps) {
-    const { stdout } = useStdout();
+    // Ink types stdout as a plain WritableStream, but it is the TTY stream that carries rows and columns.
+    const stdout = useStdout().stdout as NodeJS.WriteStream;
     const { exit } = useApp();
 
     const [rows, setRows] = useState(stdout?.rows ?? 24);

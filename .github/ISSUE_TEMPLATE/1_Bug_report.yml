@@ -1,0 +1,53 @@
+name: Bug Report
+description: "Report something that's broken."
+body:
+  - type: markdown
+    attributes:
+      value: "Please read [our full contribution guide](https://laravel.com/docs/contributions#bug-reports) before submitting bug reports."
+  - type: input
+    attributes:
+      label: Multiplex Version
+      description: Provide the Multiplex version that you are using.
+      placeholder: 0.4.5
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Node Version
+      description: Provide the Node version that you are using.
+      placeholder: 24.0.0
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Operating System & Version
+      description: Provide the operating system and version you are using.
+      placeholder: "macOS 26.0"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Terminal Application
+      description: Provide the name of the terminal application you are using.
+      placeholder: "iTerm"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Laravel Version
+      description: If applicable, provide the Laravel version that you are using.
+      placeholder: 13.0.0
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: Description
+      description: Provide a detailed description of the issue you are facing.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps To Reproduce
+      description: Provide detailed steps to reproduce your issue, including the full `multiplex` command you ran.
+    validations:
+      required: true

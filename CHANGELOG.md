@@ -2,6 +2,36 @@
 
 All notable changes to this project will be documented in this file.
 
+## v0.4.6 - 2026-12-21
+
+### What's Changed
+
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/32
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/35
+* Bump actions/setup-node from 7.0.0 to 7.1.0 in the github-actions group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/34
+* Accept every React 19 version that ink can render with by [@SanderMuller](https://github.com/SanderMuller) in https://github.com/laravel/multiplex/pull/37
+* Bump @types/node from 26.6.4 to 26.6.5 in the npm group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/38
+* Bump react from 19.3.0 to 19.3.1 in the npm group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/39
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/40
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/42
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/43
+* Bump @biomejs/biome from 2.6.6 to 2.6.8 in the npm group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/44
+* Bump the npm group with 3 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/46
+* Bump the npm group with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/47
+* Fix build after @types/node bump by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/multiplex/pull/48
+* Bump the github-actions group across 1 directory with 2 updates by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/45
+* Enable Dependabot auto-merge by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/multiplex/pull/49
+* Auto-merge patch & minor Dependabot updates in every ecosystem by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/multiplex/pull/50
+* Bump @types/node from 26.6.11 to 26.6.12 in the npm group by [@dependabot](https://github.com/dependabot)[bot] in https://github.com/laravel/multiplex/pull/51
+* Add the standard Laravel repo files by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/multiplex/pull/52
+* Document how to stop Sail and Docker commands by [@joetannenbaum](https://github.com/joetannenbaum) in https://github.com/laravel/multiplex/pull/53
+
+### New Contributors
+
+* [@SanderMuller](https://github.com/SanderMuller) made their first contribution in https://github.com/laravel/multiplex/pull/37
+
+**Full Changelog**: https://github.com/laravel/multiplex/compare/v0.4.5...v0.4.6
+
 ## v0.4.5 - 2026-09-29
 
 ### What's Changed

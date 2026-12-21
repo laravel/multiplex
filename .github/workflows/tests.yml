@@ -30,3 +30,25 @@ jobs:
             - run: pnpm run lint
             - run: pnpm run build
             - run: pnpm test
+
+    # Waits on `needs` rather than a required-checks ruleset, because a ruleset
+    # also rejects the release and changelog commits pushed straight to main.
+    dependabot:
+        needs: check
+        if: ${{ github.event_name == 'pull_request' && github.actor == 'dependabot[bot]' }}
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        permissions:
+            contents: write
+            pull-requests: write
+        steps:
+            - name: Dependabot metadata
+              id: metadata
+              uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
+            - name: Merge patch & minor updates
+              if: ${{ contains(fromJSON('["version-update:semver-minor", "version-update:semver-patch"]'), steps.metadata.outputs.update-type) }}
+              run: gh pr merge --squash --match-head-commit "$HEAD_SHA" "$PR_URL"
+              env:
+                  HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+                  PR_URL: ${{ github.event.pull_request.html_url }}
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -184,6 +184,37 @@ A desktop notification is sent when a process permanently fails (macOS via `osas
 
 Use `--no-restart` to turn it off entirely, for one-shot commands like builds or migrations.
 
+## Sail and Docker
+
+Docker [doesn't pass signals](https://github.com/moby/moby/issues/9098) from `docker exec` to the process it started. When you quit multiplex or restart a command with `r`, `sail artisan reverb:start` stops on your machine, but Reverb keeps running in the container and holds its port.
+
+To stop it in the container too, save this script as `sail-dev` in your project and run `chmod +x sail-dev`:
+
+```sh
+#!/bin/sh
+
+export SAIL_SKIP_CHECKS=1
+
+stop() {
+    while ./vendor/bin/sail exec -T laravel.test pkill -f "artisan $*\$"; do
+        sleep 0.2
+    done
+}
+
+trap 'stop "$@"; exit' TERM
+
+stop "$@"
+
+./vendor/bin/sail artisan "$@" &
+wait $!
+```
+
+```bash
+multiplex 'reverb,./sail-dev reverb:start --debug' 'vite,npm run dev'
+```
+
+It stops every process in the container started with the same artisan command and arguments, both on quit and before each start. If your app service isn't named `laravel.test`, change the name in the script.
+
 ## Keyboard Shortcuts
 
 ### Navigation
